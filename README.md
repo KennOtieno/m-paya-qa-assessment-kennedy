@@ -1,0 +1,1 @@
+# m-paya-qa-assessment-kennedy
